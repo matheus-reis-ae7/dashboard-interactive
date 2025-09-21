@@ -1,0 +1,81 @@
+id,date,expense_type,category,amount,description
+1,2024-01-03,Aluguel,Fixo,8500.00,Aluguel loja principal - Janeiro
+2,2024-01-05,Energia Elétrica,Variável,1250.00,Conta de luz - Janeiro
+3,2024-01-08,Marketing Digital,Marketing,2200.00,Google Ads e Facebook Ads
+4,2024-01-10,Salários,Pessoal,15200.00,Folha de pagamento - Janeiro
+5,2024-01-12,Transporte,Logística,1800.00,Entrega de móveis - Janeiro
+6,2024-01-15,Telefone/Internet,Fixo,450.00,Telecomunicações - Janeiro
+7,2024-01-18,Seguro,Fixo,680.00,Seguro da loja e estoque
+8,2024-01-20,Material de Escritório,Administrativo,320.00,Papel, canetas, impressora
+9,2024-01-22,Manutenção,Variável,580.00,Reparo ar condicionado
+10,2024-01-25,Contabilidade,Serviços,1200.00,Honorários contador - Janeiro
+11,2024-02-02,Aluguel,Fixo,8500.00,Aluguel loja principal - Fevereiro
+12,2024-02-05,Energia Elétrica,Variável,1380.00,Conta de luz - Fevereiro
+13,2024-02-08,Marketing Digital,Marketing,2800.00,Campanha Dia dos Namorados
+14,2024-02-10,Salários,Pessoal,15200.00,Folha de pagamento - Fevereiro
+15,2024-02-12,Transporte,Logística,2100.00,Entrega de móveis - Fevereiro
+16,2024-02-15,Telefone/Internet,Fixo,450.00,Telecomunicações - Fevereiro
+17,2024-02-18,Limpeza,Serviços,380.00,Produtos de limpeza e faxina
+18,2024-02-20,Uniformes,Pessoal,620.00,Uniformes para vendedores
+19,2024-02-22,Marketing Offline,Marketing,1500.00,Panfletos e outdoor
+20,2024-02-25,Contabilidade,Serviços,1200.00,Honorários contador - Fevereiro
+21,2024-03-01,Aluguel,Fixo,8500.00,Aluguel loja principal - Março
+22,2024-03-05,Energia Elétrica,Variável,1180.00,Conta de luz - Março
+23,2024-03-08,Marketing Digital,Marketing,2600.00,Google Ads e redes sociais
+24,2024-03-10,Salários,Pessoal,15200.00,Folha de pagamento - Março
+25,2024-03-12,Transporte,Logística,1950.00,Entrega de móveis - Março
+26,2024-03-15,Telefone/Internet,Fixo,450.00,Telecomunicações - Março
+27,2024-03-18,Água,Fixo,180.00,Conta de água - Março
+28,2024-03-20,Segurança,Serviços,850.00,Sistema de alarme e monitoramento
+29,2024-03-22,Treinamento,Pessoal,1200.00,Curso de vendas para equipe
+30,2024-03-25,Contabilidade,Serviços,1200.00,Honorários contador - Março
+31,2024-04-02,Aluguel,Fixo,8500.00,Aluguel loja principal - Abril
+32,2024-04-05,Energia Elétrica,Variável,1320.00,Conta de luz - Abril
+33,2024-04-08,Marketing Digital,Marketing,3200.00,Campanha Páscoa e outono
+34,2024-04-10,Salários,Pessoal,15200.00,Folha de pagamento - Abril
+35,2024-04-12,Transporte,Logística,2200.00,Entrega de móveis - Abril
+36,2024-04-15,Telefone/Internet,Fixo,450.00,Telecomunicações - Abril
+37,2024-04-18,Reforma,Variável,3500.00,Pintura e pequenos reparos
+38,2024-04-20,Material de Embalagem,Logística,480.00,Plástico bolha e fita
+39,2024-04-22,Software,Tecnologia,680.00,Sistema de gestão - licença
+40,2024-04-25,Contabilidade,Serviços,1200.00,Honorários contador - Abril
+41,2024-05-01,Aluguel,Fixo,8500.00,Aluguel loja principal - Maio
+42,2024-05-05,Energia Elétrica,Variável,1420.00,Conta de luz - Maio
+43,2024-05-08,Marketing Digital,Marketing,3800.00,Campanha Dia das Mães
+44,2024-05-10,Salários,Pessoal,16200.00,Folha + comissões - Maio
+45,2024-05-12,Transporte,Logística,2800.00,Entrega de móveis - Maio
+46,2024-05-15,Telefone/Internet,Fixo,450.00,Telecomunicações - Maio
+47,2024-05-18,Decoração Loja,Marketing,1200.00,Nova vitrine Dia das Mães
+48,2024-05-20,Combustível,Logística,620.00,Gasolina caminhão de entregas
+49,2024-05-22,Ferramentas,Operacional,380.00,Chaves de fenda e martelos
+50,2024-05-25,Contabilidade,Serviços,1200.00,Honorários contador - Maio
+51,2024-06-02,Aluguel,Fixo,8500.00,Aluguel loja principal - Junho
+52,2024-06-05,Energia Elétrica,Variável,1380.00,Conta de luz - Junho
+53,2024-06-08,Marketing Digital,Marketing,2900.00,Google Ads e Instagram
+54,2024-06-10,Salários,Pessoal,15200.00,Folha de pagamento - Junho
+55,2024-06-12,Transporte,Logística,2400.00,Entrega de móveis - Junho
+56,2024-06-15,Telefone/Internet,Fixo,450.00,Telecomunicações - Junho
+57,2024-06-18,Equipamentos,Capital,2800.00,Nova empilhadeira
+58,2024-06-20,Manutenção Veículos,Logística,850.00,Revisão caminhão entregas
+59,2024-06-22,Material de Limpeza,Operacional,180.00,Produtos higienização
+60,2024-06-25,Contabilidade,Serviços,1200.00,Honorários contador - Junho
+61,2024-07-01,Aluguel,Fixo,8500.00,Aluguel loja principal - Julho
+62,2024-07-05,Energia Elétrica,Variável,1580.00,Conta de luz - Julho (férias)
+63,2024-07-08,Marketing Digital,Marketing,3400.00,Campanha férias escolares
+64,2024-07-10,Salários,Pessoal,16800.00,Folha + férias - Julho
+65,2024-07-12,Transporte,Logística,2600.00,Entrega de móveis - Julho
+66,2024-07-15,Telefone/Internet,Fixo,450.00,Telecomunicações - Julho
+67,2024-07-18,Ar Condicionado,Variável,420.00,Manutenção sistema climatização
+68,2024-07-20,Evento,Marketing,1800.00,Participação feira de móveis
+69,2024-07-22,Brindes,Marketing,680.00,Chaveiros e sacolas promocionais
+70,2024-07-25,Contabilidade,Serviços,1200.00,Honorários contador - Julho
+71,2024-08-02,Aluguel,Fixo,8500.00,Aluguel loja principal - Agosto
+72,2024-08-05,Energia Elétrica,Variável,1480.00,Conta de luz - Agosto
+73,2024-08-08,Marketing Digital,Marketing,3000.00,Campanha Dia dos Pais
+74,2024-08-10,Salários,Pessoal,15200.00,Folha de pagamento - Agosto
+75,2024-08-12,Transporte,Logística,2300.00,Entrega de móveis - Agosto
+76,2024-08-15,Telefone/Internet,Fixo,450.00,Telecomunicações - Agosto
+77,2024-08-18,Estoque,Capital,8500.00,Compra novos móveis fornecedor
+78,2024-08-20,Seguro Transporte,Logística,520.00,Seguro cargas em trânsito
+79,2024-08-22,Consultoria,Serviços,1500.00,Consultoria em vendas
+80,2024-08-25,Contabilidade,Serviços,1200.00,Honorários contador - Agosto

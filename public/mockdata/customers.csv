@@ -1,0 +1,41 @@
+id,name,region,purchase_count,lifetime_value
+1,Empresa ABC Ltda,São Paulo,45,89750.50
+2,Construtora XYZ,Rio de Janeiro,32,67890.30
+3,Decorações Premium,Minas Gerais,28,54320.80
+4,Móveis & Cia,São Paulo,38,72150.90
+5,Casa & Estilo,Paraná,25,48900.70
+6,Design Interiores,Santa Catarina,22,41280.60
+7,Ambientes Sofisticados,Rio Grande do Sul,30,58750.40
+8,Loja do Lar,São Paulo,18,35650.20
+9,Decorar & Viver,Bahia,20,39870.10
+10,Espaço Móveis,Goiás,16,32540.80
+11,Construtora Beta,São Paulo,12,28950.30
+12,Arquitetura Plus,Rio de Janeiro,15,32100.50
+13,Studio Design,Minas Gerais,19,38750.90
+14,Casa Moderna,São Paulo,24,45980.70
+15,Ambiente Ideal,Paraná,13,26840.40
+16,Móveis Finos,Santa Catarina,17,33670.80
+17,Design Casa,Rio Grande do Sul,21,42380.60
+18,Decorações Especiais,São Paulo,14,29560.20
+19,Loja Premium,Bahia,11,23890.10
+20,Móveis Elegantes,Goiás,9,19750.50
+21,Empresa Delta,São Paulo,26,51240.30
+22,Construtora Gama,Rio de Janeiro,23,44980.70
+23,Interiores Modernos,Minas Gerais,18,36570.40
+24,Casa & Decoração,São Paulo,22,43290.80
+25,Ambientes Únicos,Paraná,16,32150.60
+26,Design Exclusivo,Santa Catarina,19,37840.20
+27,Móveis Especiais,Rio Grande do Sul,15,31450.90
+28,Decorar Bem,São Paulo,13,27380.50
+29,Casa Estilo,Bahia,12,25670.30
+30,Móveis & Decoração,Goiás,10,21590.70
+31,Construtora Sigma,São Paulo,8,18950.40
+32,Arquitetura Moderna,Rio de Janeiro,11,24680.20
+33,Studio Casa,Minas Gerais,14,29370.60
+34,Decorações Finas,São Paulo,17,34580.80
+35,Ambiente Sofisticado,Paraná,9,19840.30
+36,Casa Premium,Santa Catarina,12,26950.50
+37,Design Requintado,Rio Grande do Sul,15,31780.70
+38,Móveis de Luxo,São Paulo,7,16450.90
+39,Decorar & Ousar,Bahia,6,14230.40
+40,Espaço Design,Goiás,8,17890.20

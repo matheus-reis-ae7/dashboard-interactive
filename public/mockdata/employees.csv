@@ -1,0 +1,11 @@
+id,name,role,salary,bonus,hire_date
+1,Carlos Silva,Gerente Geral,8500.00,2500.00,2022-03-15
+2,Maria Santos,Vendedora Senior,3200.00,800.00,2021-08-20
+3,João Oliveira,Vendedor,2800.00,600.00,2023-01-10
+4,Ana Costa,Vendedora,2800.00,650.00,2022-11-05
+5,Pedro Rodrigues,Estoquista,2200.00,300.00,2020-06-12
+6,Julia Ferreira,Caixa,2400.00,400.00,2022-02-28
+7,Roberto Lima,Entregador,2600.00,450.00,2021-10-18
+8,Luciana Alves,Decoradora,3500.00,900.00,2023-03-22
+9,Fernando Souza,Montador,2300.00,350.00,2022-07-30
+10,Camila Barbosa,Auxiliar Administrativa,2100.00,250.00,2023-05-14
