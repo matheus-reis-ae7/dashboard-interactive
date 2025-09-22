@@ -79,3 +79,54 @@ id,date,product,category,quantity,unit_price,total,customer_region
 78,2024-08-20,Cadeira Escola,Cadeiras,20,59.90,1198.00,São Paulo
 79,2024-08-22,Mesa Bi-partida,Mesas,1,899.90,899.90,Bahia
 80,2024-08-25,Painel Decorativo,Painéis,1,599.90,599.90,Goiás
+81,2024-09-02,Sofá Modular,Sofás,1,5299.90,5299.90,São Paulo
+82,2024-09-05,Mesa Jantar Mármore,Mesas,1,2499.90,2499.90,Rio de Janeiro
+83,2024-09-08,Guarda-roupa Planejado,Roupeiros,1,4999.90,4999.90,Minas Gerais
+84,2024-09-10,Poltrona Egg,Poltronas,2,1899.90,3799.80,São Paulo
+85,2024-09-12,Rack Moderno,Racks,2,799.90,1599.80,Paraná
+86,2024-09-15,Cama com Baú,Camas,1,2199.90,2199.90,Santa Catarina
+87,2024-09-18,Buffet Bar,Buffets,1,1599.90,1599.90,Rio Grande do Sul
+88,2024-09-20,Cadeira Tulipa,Cadeiras,6,199.90,1199.40,São Paulo
+89,2024-09-22,Mesa Lateral,Mesas,2,299.90,599.80,Bahia
+90,2024-09-25,Estante Livros,Estantes,1,699.90,699.90,Goiás
+91,2024-09-28,Sofá Chaise Longue,Sofás,1,3799.90,3799.90,Distrito Federal
+92,2024-09-30,Cômoda Vintage,Cômodas,1,899.90,899.90,Espírito Santo
+93,2024-10-03,Sofá Cama,Sofás,1,2799.90,2799.90,São Paulo
+94,2024-10-05,Mesa Jantar Industrial,Mesas,1,1499.90,1499.90,Rio de Janeiro
+95,2024-10-08,Guarda-roupa Espelhado,Roupeiros,1,2799.90,2799.90,Minas Gerais
+96,2024-10-10,Poltrona Relax,Poltronas,2,1299.90,2599.80,São Paulo
+97,2024-10-12,Rack Pé Palito,Racks,1,599.90,599.90,Paraná
+98,2024-10-15,Cama King,Camas,1,2999.90,2999.90,Santa Catarina
+99,2024-10-18,Buffet Espelhado,Buffets,1,1899.90,1899.90,Rio Grande do Sul
+100,2024-10-20,Cadeira Fixa,Cadeiras,10,99.90,999.00,São Paulo
+101,2024-10-22,Mesa Console,Mesas,1,799.90,799.90,Bahia
+102,2024-10-25,Painel Ripado,Painéis,1,999.90,999.90,Goiás
+103,2024-10-28,Sofá 2 Lugares,Sofás,2,1899.90,3799.80,Distrito Federal
+104,2024-10-30,Cadeira Gamer,Cadeiras,2,899.90,1799.80,Espírito Santo
+105,2024-10-31,Cama Box Queen,Camas,2,2699.80,5399.60,São Paulo
+106,2024-11-03,Sofá 3 Lugares Premium,Sofás,2,4199.90,8399.80,São Paulo
+107,2024-11-05,Mesa Jantar Extensível,Mesas,1,1699.90,1699.90,Rio de Janeiro
+108,2024-11-08,Cômoda com Espelho,Cômodas,1,1099.90,1099.90,Minas Gerais
+109,2024-11-10,Poltrona Charles Eames,Poltronas,4,599.90,2399.60,São Paulo
+110,2024-11-12,Rack Industrial,Racks,1,899.90,899.90,Paraná
+111,2024-11-15,Cama Box Casal,Camas,2,1799.90,3599.80,Santa Catarina
+112,2024-11-18,Buffet Rustico,Buffets,1,1399.90,1399.90,Rio Grande do Sul
+113,2024-11-20,Cadeira Acapulco,Cadeiras,8,149.90,1199.20,São Paulo
+114,2024-11-22,Mesa Centro Redonda,Mesas,2,599.90,1199.80,Bahia
+115,2024-11-25,Painel Home Theater,Painéis,2,1199.90,2399.80,Goiás
+116,2024-11-28,Sofá Retrátil 4 Lugares,Sofás,1,4299.90,4299.90,Distrito Federal
+117,2024-11-30,Estante Modular,Estantes,2,799.90,1599.80,Espírito Santo
+118,2024-12-01,Cama com Baú,Camas,2,2199.90,4399.80,São Paulo
+119,2024-12-03,Sofá Reclinável,Sofás,2,6799.90,13599.80,São Paulo
+120,2024-12-05,Mesa Jantar Madeira,Mesas,2,2199.90,4399.80,Rio de Janeiro
+121,2024-12-08,Guarda-roupa 6 Portas,Roupeiros,2,3199.90,6399.80,Minas Gerais
+122,2024-12-10,Poltrona Presidente,Poltronas,3,1599.90,4799.70,São Paulo
+123,2024-12-12,Rack TV 60 Polegadas,Racks,2,1199.90,2399.80,Paraná
+124,2024-12-15,Cama King Size,Camas,2,2999.90,5999.80,Santa Catarina
+125,2024-12-18,Buffet Sala de Jantar,Buffets,2,1999.90,3999.80,Rio Grande do Sul
+126,2024-12-20,Cadeira Escritório,Cadeiras,15,499.90,7498.50,São Paulo
+127,2024-12-22,Mesa Centro Vidro,Mesas,3,899.90,2699.70,Bahia
+128,2024-12-24,Estante 5 Prateleiras,Estantes,3,699.90,2099.70,Goiás
+129,2024-12-26,Sofá Canto Tecido,Sofás,2,3299.90,6599.80,Distrito Federal
+130,2024-12-28,Poltrona Bergère,Poltronas,3,1299.90,3899.70,Espírito Santo
+131,2024-12-30,Mesa Escrivaninha,Mesas,5,499.90,2499.50,São Paulo

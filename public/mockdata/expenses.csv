@@ -79,3 +79,54 @@ id,date,expense_type,category,amount,description
 78,2024-08-20,Seguro Transporte,Logística,520.00,Seguro cargas em trânsito
 79,2024-08-22,Consultoria,Serviços,1500.00,Consultoria em vendas
 80,2024-08-25,Contabilidade,Serviços,1200.00,Honorários contador - Agosto
+81,2024-09-02,Aluguel,Fixo,8500.00,Aluguel loja principal - Setembro
+82,2024-09-05,Energia Elétrica,Variável,1520.00,Conta de luz - Setembro
+83,2024-09-08,Marketing Digital,Marketing,2800.00,Marketing digital redes sociais
+84,2024-09-10,Salários,Pessoal,15200.00,Folha de pagamento - Setembro
+85,2024-09-12,Transporte,Logística,2100.00,Entrega de móveis - Setembro
+86,2024-09-15,Telefone/Internet,Fixo,450.00,Telecomunicações - Setembro
+87,2024-09-18,Estoque,Capital,7800.00,Reposição de estoque
+88,2024-09-20,Material de Escritório,Administrativo,350.00,Suprimentos escritório
+89,2024-09-22,Manutenção,Variável,620.00,Manutenção ar condicionado
+90,2024-09-25,Contabilidade,Serviços,1200.00,Honorários contador - Setembro
+91,2024-09-28,Seguro,Fixo,680.00,Seguro da loja e estoque
+92,2024-09-30,Treinamento Equipe,Pessoal,1500.00,Capacitação em vendas
+93,2024-10-02,Aluguel,Fixo,8500.00,Aluguel loja principal - Outubro
+94,2024-10-05,Energia Elétrica,Variável,1580.00,Conta de luz - Outubro
+95,2024-10-08,Marketing Digital,Marketing,3500.00,Campanha Black Friday antecipada
+96,2024-10-10,Salários,Pessoal,15200.00,Folha de pagamento - Outubro
+97,2024-10-12,Transporte,Logística,2400.00,Entrega de móveis - Outubro
+98,2024-10-15,Telefone/Internet,Fixo,450.00,Telecomunicações - Outubro
+99,2024-10-18,Estoque,Capital,9500.00,Estoque para Black Friday
+100,2024-10-20,Material de Escritório,Administrativo,280.00,Suprimentos escritório
+101,2024-10-22,Consultoria,Serviços,1800.00,Consultoria em marketing
+102,2024-10-25,Contabilidade,Serviços,1200.00,Honorários contador - Outubro
+103,2024-10-28,Seguro Transporte,Logística,580.00,Seguro cargas em trânsito
+104,2024-10-30,Despesas Bancárias,Financeiro,450.00,Tarifas e IOF
+105,2024-11-02,Aluguel,Fixo,8500.00,Aluguel loja principal - Novembro
+106,2024-11-05,Energia Elétrica,Variável,1620.00,Conta de luz - Novembro
+107,2024-11-08,Marketing Digital,Marketing,4200.00,Campanha Black Friday
+108,2024-11-10,Salários,Pessoal,15200.00,Folha de pagamento - Novembro
+109,2024-11-12,Transporte,Logística,2800.00,Entrega de móveis - Novembro
+110,2024-11-15,Telefone/Internet,Fixo,450.00,Telecomunicações - Novembro
+111,2024-11-18,Estoque,Capital,6500.00,Reposição de estoque pós-Black Friday
+112,2024-11-20,Manutenção,Variável,850.00,Manutenção geral da loja
+113,2024-11-22,Temporários,Pessoal,3500.00,Contratação temporária Black Friday
+114,2024-11-25,Contabilidade,Serviços,1200.00,Honorários contador - Novembro
+115,2024-11-28,Seguro,Fixo,680.00,Seguro da loja e estoque
+116,2024-11-30,Comissões,Pessoal,4800.00,Comissões vendas Black Friday
+117,2024-12-02,Aluguel,Fixo,8500.00,Aluguel loja principal - Dezembro
+118,2024-12-05,Energia Elétrica,Variável,1750.00,Conta de luz - Dezembro
+119,2024-12-08,Marketing Digital,Marketing,3800.00,Campanha Natal e Ano Novo
+120,2024-12-10,Salários,Pessoal,15200.00,Folha de pagamento - Dezembro
+121,2024-12-12,13º Salário,Pessoal,15200.00,13º salário funcionários
+122,2024-12-15,Telefone/Internet,Fixo,450.00,Telecomunicações - Dezembro
+123,2024-12-15,Transporte,Logística,3200.00,Entrega de móveis - Dezembro
+124,2024-12-18,Confraternização,Pessoal,2500.00,Festa de fim de ano
+125,2024-12-20,Temporários,Pessoal,3800.00,Contratação temporária Natal
+126,2024-12-22,Material de Escritório,Administrativo,420.00,Suprimentos escritório
+127,2024-12-24,Bônus,Pessoal,5500.00,Bônus anuais funcionários
+128,2024-12-25,Contabilidade,Serviços,1800.00,Fechamento anual - Dezembro
+129,2024-12-28,Seguro Transporte,Logística,580.00,Seguro cargas em trânsito
+130,2024-12-30,Manutenção,Variável,950.00,Manutenção final de ano
+131,2024-12-31,Comissões,Pessoal,6200.00,Comissões vendas Dezembro
