@@ -4,17 +4,20 @@ import { TrendingUp } from 'lucide-react'
 import FiltersBar from './FiltersBar'
 import KPICards from '../KPICards/KPICards'
 import SalesKPICards from '../KPICards/SalesKPICards'
+import ProductsKPICards from '../KPICards/ProductsKPICards'
 import FinancialCharts from '../Charts/FinancialCharts'
 import SalesCharts from '../Charts/SalesCharts'
+import ProductsCharts from '../Charts/ProductsCharts'
 import FinancialTable from '../TablePreview/FinancialTable'
 import SalesTable from '../TablePreview/SalesTable'
+import ProductsTable from '../TablePreview/ProductsTable'
 
 interface DashboardProps {
   activeView: string
 }
 
 const Dashboard: React.FC<DashboardProps> = ({ activeView }) => {
-  const { isLoading, error, kpis, sales, expenses, taxes, customers, monthlyData } = useData()
+  const { isLoading, error, kpis, sales, expenses, taxes, customers, products, monthlyData } = useData()
 
   if (isLoading) {
     return (
@@ -113,11 +116,39 @@ const Dashboard: React.FC<DashboardProps> = ({ activeView }) => {
       
       case 'Produtos':
         return (
-          <div className="animate-fade-in">
-            <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-6">Produtos</h2>
-            <div className="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700">
-              <p className="text-gray-500 dark:text-gray-400">Conteúdo da página de Produtos será exibido aqui.</p>
+          <div className="space-y-6 animate-fade-in">
+            <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-4 mb-6">
+              <h2 className="text-2xl font-bold text-gray-900 dark:text-white flex items-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mr-2 text-amber-500">
+                  <path d="m7 21 4.3-4.3"></path>
+                  <path d="M22 13V7l-5-5H8a2 2 0 0 0-2 2v2"></path>
+                  <path d="M19 17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l5 5h3a2 2 0 0 1 2 2Z"></path>
+                </svg>
+                Produtos
+              </h2>
             </div>
+
+            {/* Filtros */}
+            <FiltersBar 
+              className="mb-4"
+            />
+            
+            {/* KPIs */}
+            <ProductsKPICards 
+              className="mb-6"
+            />
+
+            {/* Gráficos */}
+            <ProductsCharts 
+              className="mb-6"
+            />
+
+            {/* Tabela de Produtos */}
+            <ProductsTable 
+              products={products}
+              sales={sales}
+              className="mb-6"
+            />
           </div>
         )
       
