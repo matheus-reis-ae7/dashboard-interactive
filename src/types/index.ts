@@ -90,6 +90,15 @@ export interface KPIData {
   active_customers: number
   top_selling_category: string
   growth_rate: number
+  // Novos KPIs
+  operational_cost: number
+  marketing_cost: number
+  customer_acquisition_cost: number
+  avg_sale_value: number
+  conversion_rate: number
+  repeat_purchase_rate: number
+  inventory_turnover: number
+  return_on_investment: number
 }
 
 // Tipos para filtros
@@ -98,6 +107,7 @@ export interface FilterState {
     start: string
     end: string
   }
+  periodFilter: string // 'todos', 'janeiro', 'fevereiro', 'trimestre1', etc.
   categories: string[]
   regions: string[]
   products: string[]
@@ -132,7 +142,10 @@ export interface ThemeContextType {
 export interface ChartConfig {
   type: 'line' | 'bar' | 'doughnut' | 'pie' | 'area'
   title: string
-  data: any[]
+  data: {
+    labels: string[];
+    datasets: any[];
+  }
   options?: any
   responsive?: boolean
   maintainAspectRatio?: boolean
