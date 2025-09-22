@@ -29,7 +29,7 @@ const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose, activeItem, onItemCl
 
       {/* Barra lateral */}
       <aside 
-        className={`fixed top-0 left-0 z-30 h-full w-64 bg-white dark:bg-gray-800 shadow-lg transform transition-transform duration-300 ease-in-out ${
+        className={`fixed top-0 left-0 z-30 h-full w-60 bg-white dark:bg-gray-800 shadow-lg transform transition-transform duration-300 ease-in-out overflow-hidden ${
           isOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'
         } lg:relative lg:z-0`}
       >
@@ -50,7 +50,7 @@ const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose, activeItem, onItemCl
         </div>
 
         {/* Menu principal */}
-        <div className="h-full flex flex-col justify-between pb-4">
+        <div className="h-full flex flex-col">
           <nav className="mt-4">
             <ul className="space-y-1 px-3">
               {menuItems.map((item) => (
@@ -72,7 +72,7 @@ const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose, activeItem, onItemCl
           </nav>
 
           {/* Item Configurações no rodapé */}
-          <div className="mt-auto px-3">
+          <div className="absolute bottom-0 left-0 right-0 px-3 pb-4">
             <button 
               className="w-full flex items-center px-4 py-2.5 text-left rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors duration-200"
             >
